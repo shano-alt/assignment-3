@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Announcements{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+  <h2 class="fw-bold text-dark">📢 Announcements</h2>
+  <a href="{% url 'announcement_create' %}" class="btn btn-anime">+ Add New 🌟</a>
+</div>
+
+<div class="row">
+  {% for announcement in announcements %}
+    <div class="col-md-6 mb-4">
+      <div class="anime-card h-100">
+        <h5 class="fw-bold">🌸 {{ announcement.title }}</h5>
+        <p class="small text-muted">{{ announcement.created_at|date:"M d, Y" }}</p>
+        <p>{{ announcement.content|truncatewords:15 }}</p>
+        <a href="{% url 'announcement_detail' announcement.pk %}" class="btn btn-anime btn-sm">Read More ➡️</a>
+      </div>
+    </div>
+  {% empty %}
+    <p class="text-dark">😢 No announcements yet...</p>
+  {% endfor %}
+</div>
+{% endblock %}

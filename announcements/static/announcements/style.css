@@ -1,0 +1,155 @@
+/* Soft gradient background */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(120deg, #f6d365, #fda085);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar with glass effect */
+nav {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.3);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    margin-right: 20px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #222;
+}
+
+/* Page container with card effect */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1, h2 {
+    font-weight: 700;
+    color: #444;
+}
+
+/* Buttons with pastel style */
+button {
+    background: #fff;
+    border: 2px solid #f6a192;
+    border-radius: 25px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #f57b7b;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #f57b7b;
+    color: white;
+}
+
+#toggle-btn {
+    margin-top: 15px;
+}
+
+/* Announcement list layout */
+.announcement-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+/* Card design */
+.announcement-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.announcement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Read More button */
+.read-btn {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    background: #fff;
+    border: 2px solid #f6a192;
+    border-radius: 25px;
+    padding: 8px 16px;
+    font-weight: 600;
+    color: #f57b7b;
+    transition: all 0.3s ease;
+}
+
+.read-btn:hover {
+    background: #f57b7b;
+    color: white;
+}
+
+/* Form container */
+.announcement-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Input fields */
+.announcement-form input,
+.announcement-form textarea,
+.announcement-form select {
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(6px);
+    transition: border 0.2s ease;
+}
+
+.announcement-form input:focus,
+.announcement-form textarea:focus,
+.announcement-form select:focus {
+    border: 1px solid #f57b7b;
+    outline: none;
+}
+
+/* Submit button */
+.announcement-form button {
+    background: #f57b7b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.announcement-form button:hover {
+    background: #e96d6d;
+    transform: translateY(-2px);
+}

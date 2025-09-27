@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="text-center">
+  <div class="anime-card">
+    <h1 class="fw-bold">✨ Welcome to Home page 🌸</h1>
+    <p class="lead">Your kawaii place to share and read announcements!</p>
+    <a href="{% url 'announcement_list' %}" class="btn btn-anime btn-lg">Go to Announcements 🚀</a>
+  </div>
+</div>
+{% endblock %}

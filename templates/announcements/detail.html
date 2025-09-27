@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ announcement.title }}{% endblock %}
+
+{% block content %}
+<div class="anime-card">
+  <h2 class="fw-bold">🔥 {{ announcement.title }}</h2>
+  <p class="small text-muted">Posted on {{ announcement.created_at|date:"M d, Y H:i" }}</p>
+  <p>{{ announcement.content }}</p>
+  <a href="{% url 'announcement_list' %}" class="btn btn-anime">⬅️ Back</a>
+</div>
+{% endblock %}
